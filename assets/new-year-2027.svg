@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">С наступающим 2027 годом!</title>
+  <desc id="desc">Праздничная зимняя открытка со звёздами, ёлками и поздравлением.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b48"/>
+      <stop offset=".52" stop-color="#283d79"/>
+      <stop offset="1" stop-color="#80649a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0b0"/>
+      <stop offset=".52" stop-color="#f8d77d"/>
+      <stop offset="1" stop-color="#e5ad54"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#fff4c8" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#fff4c8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" rx="30" fill="url(#sky)"/>
+  <circle cx="600" cy="337" r="250" fill="url(#glow)" opacity=".4"/>
+  <circle cx="600" cy="337" r="207" fill="none" stroke="#f4d88f" stroke-opacity=".3" stroke-width="1.5"/>
+  <circle cx="600" cy="337" r="220" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/>
+
+  <g fill="#fff5d5">
+    <circle cx="113" cy="113" r="2.3"/><circle cx="218" cy="206" r="1.8"/>
+    <circle cx="323" cy="91" r="2.2"/><circle cx="424" cy="159" r="1.5"/>
+    <circle cx="511" cy="76" r="1.8"/><circle cx="708" cy="92" r="2"/>
+    <circle cx="806" cy="151" r="1.6"/><circle cx="934" cy="86" r="2.1"/>
+    <circle cx="1067" cy="157" r="1.8"/><circle cx="1110" cy="280" r="2"/>
+    <circle cx="91" cy="291" r="1.7"/><circle cx="175" cy="390" r="2"/>
+    <circle cx="1022" cy="375" r="1.7"/><circle cx="1082" cy="459" r="2"/>
+  </g>
+  <g fill="none" stroke="#fff0c3" stroke-width="2" stroke-linecap="round" opacity=".85">
+    <path d="M183 121v20m-10-10h20m-17-7 14 14m0-14-14 14"/>
+    <path d="M1000 220v18m-9-9h18m-15-6 12 12m0-12-12 12"/>
+    <path d="M339 267v14m-7-7h14m-12-5 10 10m0-10-10 10"/>
+    <path d="M902 107v14m-7-7h14m-12-5 10 10m0-10-10 10"/>
+  </g>
+  <circle cx="970" cy="132" r="34" fill="#fff1c7" opacity=".24" filter="url(#soft-glow)"/>
+  <circle cx="970" cy="132" r="19" fill="#fff1c7" opacity=".9"/>
+
+  <text x="600" y="192" text-anchor="middle" fill="#fff3d0" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="7">С НАСТУПАЮЩИМ</text>
+  <text x="600" y="388" text-anchor="middle" fill="url(#gold)" stroke="#fff0bd" stroke-opacity=".35" stroke-width="1" font-family="Georgia, 'Times New Roman', serif" font-size="190" font-weight="700" letter-spacing="4">2027</text>
+  <path d="M416 419h368" stroke="#f3d68c" stroke-opacity=".7" stroke-width="1"/>
+  <path d="m600 411 8 8-8 8-8-8z" fill="#ffe8a3"/>
+  <text x="600" y="469" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="25" letter-spacing="1.5">ПУСТЬ НОВЫЙ ГОД ПРИНЕСЁТ</text>
+  <text x="600" y="508" text-anchor="middle" fill="#fce8ba" font-family="Georgia, 'Times New Roman', serif" font-size="24">радость, тепло и вдохновение</text>
+
+  <path d="M0 568 Q190 519 350 569 T700 565 T1050 559 T1200 570 V675 H0Z" fill="#d9e7f5" opacity=".93"/>
+  <path d="M0 601 Q190 566 365 606 T720 597 T1055 596 T1200 603 V675 H0Z" fill="#f5f7fb"/>
+
+  <g fill="#14284d">
+    <path d="M82 590 139 471l57 119h-33l48 78H66l48-78z"/>
+    <path d="m1004 600 64-139 65 139h-38l54 83H988l54-83z"/>
+    <path d="m230 606 43-91 43 91h-25l38 61h-112l38-61z" opacity=".72"/>
+    <path d="m911 610 42-91 42 91h-25l38 61H898l38-61z" opacity=".72"/>
+  </g>
+  <g fill="#f5f7fb">
+    <path d="m139 471 18 39-18-10-20 13z"/>
+    <path d="m1068 461 21 46-22-11-24 14z"/>
+    <path d="m273 515 15 32-16-8-16 10z"/>
+    <path d="m953 519 15 32-16-8-16 10z"/>
+  </g>
+  <g fill="#f5d785">
+    <circle cx="139" cy="469" r="5"/><circle cx="1068" cy="459" r="5"/>
+  </g>
+</svg>
